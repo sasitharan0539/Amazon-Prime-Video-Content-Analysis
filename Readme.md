@@ -31,7 +31,7 @@ This Power BI dashboard provides an interactive analysis of Amazon Prime Video c
 
 ## Dashboard Preview
 
-![Dashboard](Images/dashboard.png)
+![Dashboard](Screenshot 2026-07-01 223209.png)
 
 ---
 
@@ -73,6 +73,6 @@ This Power BI dashboard provides an interactive analysis of Amazon Prime Video c
 
 Your Name
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: :  https://www.linkedin.com/in/sasidharan0539/ 
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/sasitharan0539 
